@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Pasión por el Baloncesto</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(to bottom, rgba(255, 140, 0, 0.85), rgba(255, 69, 0, 0.85)), 
+                  url('https://images.unsplash.com/photo-1581578017421-6f0811f22de8?auto=format&fit=crop&w=1280&q=80') no-repeat center center fixed;
+      background-size: cover;
+      color: #f0f0f0;
+      margin: 0;
+      padding: 0;
+    }
+
+    h1 {
+      text-align: center;
+      font-size: 3.2em;
+      color: #ffcc00;
+      margin: 30px 0 10px;
+      text-shadow: 3px 3px 6px #000;
+    }
+
+    .contenedor {
+      max-width: 950px;
+      margin: 20px auto;
+      background-color: rgba(255, 255, 255, 0.07);
+      padding: 35px;
+      border-radius: 15px;
+      box-shadow: 0 0 20px rgba(0,0,0,0.6);
+      backdrop-filter: blur(6px);
+      transition: transform 0.3s ease;
+    }
+
+    .contenedor:hover {
+      transform: scale(1.01);
+    }
+
+    h2 {
+      color: #ffcc00;
+      border-bottom: 2px solid #ffcc00;
+      padding-bottom: 8px;
+      margin-top: 40px;
+      font-size: 1.8em;
+    }
+
+    p {
+      line-height: 1.7;
+      font-size: 1.1em;
+      margin-bottom: 15px;
+    }
+
+    ul {
+      margin-top: 10px;
+      padding-left: 25px;
+    }
+
+    li {
+      margin-bottom: 10px;
+      font-size: 1.05em;
+    }
+
+    .video {
+      text-align: center;
+      margin-top: 30px;
+    }
+
+    .video iframe {
+      width: 100%;
+      max-width: 900px;
+      height: 505px;
+      border: none;
+      border-radius: 12px;
+      box-shadow: 0 0 15px rgba(0,0,0,0.7);
+      transition: box-shadow 0.3s ease;
+    }
+
+    .video iframe:hover {
+      box-shadow: 0 0 25px rgba(255, 204, 0, 0.8);
+    }
+
+    .boton-volver {
+      display: inline-block;
+      margin: 20px auto;
+      padding: 12px 25px;
+      background-color: #ff6600;
+      color: white;
+      font-size: 1.1em;
+      font-weight: bold;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      text-decoration: none;
+      transition: background-color 0.3s ease, transform 0.2s ease;
+    }
+
+    .boton-volver:hover {
+      background-color: #e65c00;
+      transform: scale(1.05);
+    }
+
+    footer {
+      text-align: center;
+      margin: 50px 0 20px;
+      font-size: 0.95em;
+      color: #dddddd;
+    }
+
+    @media (max-width: 768px) {
+      h1 {
+        font-size: 2.4em;
+      }
+
+      .contenedor {
+        padding: 20px;
+      }
+
+      .video iframe {
+        height: 320px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Video destacado al principio -->
+  <div class="video">
+    <h1>¡Bienvenido al Mundo del Baloncesto!</h1>
+    <iframe 
+      src="https://www.youtube.com/embed/JSovHosnxOM" 
+      title="Video de baloncesto destacado"
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+      allowfullscreen>
+    </iframe>
+  </div>
+
+  <!-- Contenido principal -->
+  <div class="contenedor">
+    <h2>Historia del Baloncesto</h2>
+    <p>
+      El baloncesto fue inventado en 1891 por James Naismith, un profesor de educación física canadiense, como una forma de mantener a sus estudiantes activos durante el invierno. El primer partido se jugó con un balón de fútbol y dos canastas de melocotones como aros.
+    </p>
+    <p>
+      Con el paso del tiempo, el deporte creció y se convirtió en uno de los más populares del mundo. Hoy, la NBA es la liga profesional más reconocida, con jugadores legendarios como Michael Jordan, Kobe Bryant y LeBron James.
+    </p>
+
+    <h2>Datos Relevantes</h2>
+    <ul>
+      <li>El primer partido de la NBA se jugó en 1946.</li>
+      <li>Un equipo de baloncesto está compuesto por 5 jugadores en la cancha.</li>
+      <li>Un partido profesional tiene 4 cuartos de 12 minutos cada uno.</li>
+      <li>La altura de la canasta es de 3.05 metros (10 pies).</li>
+      <li>Michael Jordan ganó 6 campeonatos con los Chicago Bulls.</li>
+    </ul>
+
+    <!-- Botón para volver -->
+    <div style="text-align:center;">
+      <a href="index.html" class="boton-volver">⬅ Volver a la página principal</a>
+    </div>
+  </div>
+
+  <footer>
+    © 2025 Pasión por el Baloncesto — Sitio creado con pasión por el deporte
+  </footer>
+
+</body>
+</html>

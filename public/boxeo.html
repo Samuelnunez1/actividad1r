@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Pasión por el Boxeo</title>
+  <style>
+    /* Fondo tricolor con rayos animados */
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(to right, #006847 33%, #ffffff 33%, #ffffff 66%, #ce1126 66%);
+      color: #111;
+      overflow-x: hidden;
+      position: relative;
+    }
+
+    /* Rayos animados */
+    .rayo {
+      position: fixed;
+      width: 2px;
+      height: 100vh;
+      background: rgba(255, 255, 255, 0.8);
+      animation: rayos 1.5s infinite ease-in-out;
+      opacity: 0;
+      z-index: 0;
+    }
+
+    @keyframes rayos {
+      0% {
+        opacity: 0;
+        height: 0;
+        transform: translateY(0);
+      }
+      50% {
+        opacity: 1;
+        height: 100vh;
+        transform: translateY(10px);
+      }
+      100% {
+        opacity: 0;
+        height: 0;
+        transform: translateY(0);
+      }
+    }
+
+    h1 {
+      text-align: center;
+      font-size: 3em;
+      color: #ce1126;
+      text-shadow: 2px 2px 8px #fff;
+      margin-top: 20px;
+      z-index: 1;
+      position: relative;
+    }
+
+    .contenedor {
+      max-width: 900px;
+      margin: 30px auto;
+      background-color: rgba(255, 255, 255, 0.9);
+      padding: 30px;
+      border-radius: 15px;
+      box-shadow: 0 0 20px rgba(0,0,0,0.4);
+      position: relative;
+      z-index: 1;
+    }
+
+    h2 {
+      color: #006847;
+      border-bottom: 2px solid #ce1126;
+      padding-bottom: 5px;
+      margin-top: 30px;
+    }
+
+    p, li {
+      font-size: 1.1em;
+      line-height: 1.6;
+    }
+
+    ul {
+      margin-top: 10px;
+      padding-left: 20px;
+    }
+
+    .video {
+      text-align: center;
+      margin-top: 20px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .video iframe {
+      width: 100%;
+      max-width: 800px;
+      height: 450px;
+      border: none;
+      border-radius: 12px;
+      box-shadow: 0 0 20px rgba(0, 0, 0, 0.6);
+    }
+
+    /* Botón para volver */
+    .boton-volver {
+      display: inline-block;
+      background-color: #ce1126;
+      color: white;
+      padding: 12px 20px;
+      border-radius: 8px;
+      font-size: 1.1em;
+      text-decoration: none;
+      font-weight: bold;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+      transition: background-color 0.3s ease, transform 0.2s ease;
+    }
+
+    .boton-volver:hover {
+      background-color: #a50d1c;
+      transform: scale(1.05);
+    }
+
+    footer {
+      text-align: center;
+      margin: 50px 0 20px;
+      font-size: 0.9em;
+      color: #333;
+      position: relative;
+      z-index: 1;
+    }
+
+    @media (max-width: 768px) {
+      h1 {
+        font-size: 2em;
+      }
+
+      .video iframe {
+        height: 280px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Rayos -->
+  <script>
+    for (let i = 0; i < 15; i++) {
+      const rayo = document.createElement('div');
+      rayo.className = 'rayo';
+      rayo.style.left = `${Math.random() * 100}%`;
+      rayo.style.animationDelay = `${Math.random() * 5}s`;
+      rayo.style.animationDuration = `${1 + Math.random() * 2}s`;
+      document.body.appendChild(rayo);
+    }
+  </script>
+
+  <!-- Video al inicio -->
+  <div class="video">
+    <h1>¡Pasión por el Boxeo Mexicano! 🥊</h1>
+    <iframe 
+      src="https://www.youtube.com/embed/kD1AEYVlc4k" 
+  title="Grandes Momentos del Boxeo Mexicano"
+  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+  allowfullscreen>
+    </iframe>
+  </div>
+
+  <!-- Contenido principal -->
+  <div class="contenedor">
+    <h2>Historia del Boxeo</h2>
+    <p>
+      El boxeo es uno de los deportes de combate más antiguos del mundo, con orígenes en la Antigua Grecia, donde era parte de los Juegos Olímpicos. A lo largo del tiempo, el boxeo evolucionó hasta convertirse en un deporte profesional en el siglo XIX, especialmente en Inglaterra y Estados Unidos.
+    </p>
+    <p>
+      En México, el boxeo se ha convertido en parte de la identidad nacional. Desde los años 50, ha producido campeones mundiales legendarios y es considerado uno de los países más importantes en este deporte.
+    </p>
+
+    <h2>Datos Relevantes del Boxeo Mexicano</h2>
+    <ul>
+      <li>Julio César Chávez es considerado el más grande boxeador mexicano, con 107 victorias.</li>
+      <li>Saúl “Canelo” Álvarez ha sido campeón en 4 divisiones distintas.</li>
+      <li>México ha producido más de 200 campeones mundiales.</li>
+      <li>El estilo mexicano se caracteriza por su agresividad, fortaleza y técnica.</li>
+      <li>El boxeo es uno de los deportes más seguidos y practicados en México.</li>
+    </ul>
+
+    <!-- Botón para volver -->
+    <a href="index.html" class="boton-volver">⬅ Volver a la página principal</a>
+  </div>
+
+  <footer>
+    © 2025 Orgullo del Boxeo Mexicano 🇲🇽🥊
+  </footer>
+
+</body>
+</html>

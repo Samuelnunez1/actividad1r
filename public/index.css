@@ -1,0 +1,177 @@
+/* Tipografía moderna */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap');
+
+:root {
+  --sombra-suave: 0 8px 20px rgba(0, 0, 0, 0.25);
+  --sombra-fuerte: 0 15px 35px rgba(0, 0, 0, 0.5);
+  --radio-borde: 20px;
+}
+
+/* Fondo negro con dorado y plateado */
+body {
+  font-family: 'Montserrat', sans-serif;
+  background: radial-gradient(circle at top left, #1c1c1c, #000 60%) no-repeat,
+              linear-gradient(135deg, rgba(255, 215, 0, 0.1), rgba(192, 192, 192, 0.1));
+  background-blend-mode: overlay;
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #e0e0e0;
+}
+
+.contenedor {
+  background: rgba(20, 20, 20, 0.9);
+  border: 1px solid rgba(255, 215, 0, 0.3);
+  backdrop-filter: blur(15px);
+  padding: 40px 30px;
+  max-width: 700px;
+  width: 90%;
+  border-radius: var(--radio-borde);
+  box-shadow: var(--sombra-suave);
+  text-align: center;
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.contenedor:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--sombra-fuerte);
+}
+
+/* Títulos */
+h1 {
+  font-weight: 700;
+  font-size: 3rem;
+  color: gold;
+  margin-bottom: 10px;
+  text-shadow: 0 0 10px rgba(255, 215, 0, 0.5);
+}
+
+h2 {
+  font-weight: 400;
+  font-size: 1.2rem;
+  color: silver;
+  margin-bottom: 30px;
+}
+
+/* Botones */
+.botones {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+
+button {
+  border: none;
+  border-radius: 12px;
+  padding: 18px 30px;
+  font-weight: 600;
+  font-size: 1.2rem;
+  color: white;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 150px;
+  justify-content: center;
+  box-shadow: var(--sombra-suave);
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+button::before {
+  content: "";
+  position: absolute;
+  width: 150%;
+  height: 150%;
+  background: rgba(255, 255, 255, 0.15);
+  top: -50%;
+  left: -50%;
+  transform: rotate(45deg);
+  transition: 0.5s;
+}
+
+button:hover::before {
+  top: -10%;
+  left: -10%;
+}
+
+button:hover {
+  transform: translateY(-6px) scale(1.05);
+  box-shadow: var(--sombra-fuerte);
+  filter: brightness(1.2);
+}
+
+button img {
+  width: 28px;
+  height: 28px;
+}
+
+/* Colores metálicos para cada botón */
+.beisbol { background: linear-gradient(45deg, gold, #b8860b); }
+.boxeo { background: linear-gradient(45deg, silver, #a9a9a9); }
+.basketbol { background: linear-gradient(45deg, #ffcc00, #d4af37); }
+.futbol { background: linear-gradient(45deg, #c0c0c0, #808080); }
+.formula1 { background: linear-gradient(45deg, #ffd700, #daa520); }
+
+/* Imagen */
+.imagen img {
+  width: 100%;
+  max-height: 400px;
+  object-fit: cover;
+  border-radius: var(--radio-borde);
+  box-shadow: var(--sombra-suave);
+  margin: 20px 0;
+  transition: transform 0.3s ease;
+}
+
+.imagen img:hover {
+  transform: scale(1.03);
+}
+
+/* Video responsivo */
+.video-responsive {
+  position: relative;
+  padding-bottom: 56.25%;
+  height: 0;
+  overflow: hidden;
+  border-radius: 12px;
+  box-shadow: var(--sombra-suave);
+  margin-bottom: 30px;
+}
+
+.video-responsive iframe {
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  border-radius: 12px;
+}
+
+/* Lista */
+ul {
+  text-align: left;
+  margin: 20px auto;
+  max-width: 500px;
+  padding-left: 20px;
+}
+
+ul li {
+  margin-bottom: 10px;
+  padding-left: 5px;
+}
+
+/* Pie de página */
+footer {
+  margin-top: 40px;
+  font-size: 0.9rem;
+  color: silver;
+  transition: color 0.3s ease;
+}
+
+footer:hover {
+  color: gold;
+}
